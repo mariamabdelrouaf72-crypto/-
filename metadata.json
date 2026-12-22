@@ -1,0 +1,6 @@
+{
+  "name": "حَلْقَة — مخبز الدوناتس الحرفي",
+  "description": "مخبز دوناتس بريوش طازج يُخمّر ٢٤ ساعة ويُخبز كل صباح في القاهرة مع خدمة الطلب وتكوين صندوق المشاركة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
